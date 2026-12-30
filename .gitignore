@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+vendor/
+.env*
+.nicegui/
+*.log
+.DS_Store
+
+# Cloud / Firebase project identifiers (keep private, do not commit to public repo)
+.firebaserc
+firebase-applet-config.json
+
+# Exported personal note backups
+folio-backup*.json
+folio-notes-backup*.zip
